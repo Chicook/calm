@@ -1,5 +1,4 @@
 # build intermediates
-.vscode/
 build/
 
 # model files
@@ -10,3 +9,5 @@ build/
 *.nsys-rep
 *.ncu-rep
 perf.data*
+config.bat
+node_modules
